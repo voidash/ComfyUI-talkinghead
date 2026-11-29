@@ -152,7 +152,7 @@ Installed 84 packages in 560ms
  + yarl==1.25.1
 
 $ .venv/bin/python -c 'import torch; print(torch.__version__, torch.__file__)'
-2.15.0 /Users/cdjk/.claude/jobs/8cfc2354/tmp/codex/comfy_talkinghead_scratch/.venv/lib/python3.12/site-packages/torch/__init__.py
+2.15.0 <scratch>/.venv/lib/python3.12/site-packages/torch/__init__.py
 
 $ uv --cache-dir cache pip install --python .venv/bin/python -r ~/github/ComfyUI-talkinghead/requirements.txt
 Resolved 65 packages in 1.65s
@@ -227,7 +227,7 @@ Installed 39 packages in 142ms
  + tzdata==2026.6
 
 $ .venv/bin/python -c 'import torch; print(torch.__version__, torch.__file__)'
-2.15.0 /Users/cdjk/.claude/jobs/8cfc2354/tmp/codex/comfy_talkinghead_scratch/.venv/lib/python3.12/site-packages/torch/__init__.py
+2.15.0 <scratch>/.venv/lib/python3.12/site-packages/torch/__init__.py
 
 $ git clone --no-local ~/github/ComfyUI-talkinghead ComfyUI/custom_nodes/ComfyUI-talkinghead
 $ uv --cache-dir cache pip install --python .venv/bin/python -r ComfyUI/custom_nodes/ComfyUI-talkinghead/requirements.txt
@@ -374,7 +374,7 @@ Installed 84 packages in 9.98s
  + yarl==1.25.1
 +zsh:13> .venv/bin/python -c 'import importlib.metadata as m; print("Host torch", m.version("torch"))'
 Host torch 2.15.0
-+zsh:14> git clone /Users/cdjk/github/ComfyUI-talkinghead ComfyUI/custom_nodes/ComfyUI-talkinghead
++zsh:14> git clone ~/github/ComfyUI-talkinghead ComfyUI/custom_nodes/ComfyUI-talkinghead
 Cloning into 'ComfyUI/custom_nodes/ComfyUI-talkinghead'...
 done.
 +zsh:15> uv pip install --python .venv/bin/python -r ComfyUI/custom_nodes/ComfyUI-talkinghead/requirements.txt
@@ -434,7 +434,7 @@ e5a3bcfed0fc33d60499fac94c0f47a7cdda8f094b2dc1a02f5288748b1d3bb1  ComfyUI/input/
 27dea42733f0ff361ce757d85a6f61ed405b07db
 
 Host import and execution (selected server log lines)
-[INFO]    3.5 seconds: /Users/cdjk/.claude/jobs/8cfc2354/tmp/codex/comfy_talkinghead_scratch/release-check/ComfyUI/custom_nodes/ComfyUI-talkinghead
+[INFO]    3.5 seconds: <scratch>/release-check/ComfyUI/custom_nodes/ComfyUI-talkinghead
 [INFO] To see the GUI go to: http://127.0.0.1:8197
 [INFO] Core ML decoder on CPU_AND_NE (51.7 dB vs reference)
 [INFO] talkinghead Avatar.speak took 12.231 s: {'frames': 215, 'audio_motion_s': 1.35, 'render_s': 8.28, 'ms_per_frame': 38.3, 'backend': 'coreml'}

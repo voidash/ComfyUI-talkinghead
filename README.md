@@ -4,6 +4,9 @@ Turn a portrait and a speech recording into a 25 fps talking-avatar video. Conne
 
 [![The five-node workflow in ComfyUI, with the source portrait, audio player and a rendered video preview](example_workflows/talkinghead.png)](example_workflows/talkinghead.png)
 
+
+> Tested end to end at talkinghead `a61c5e3`. The pin is `41fa7b6`, which adds only a fallback for older onnxruntime versions (common in existing ComfyUI environments) and README changes.
+
 ## Install
 
 Use Git and the Python environment that runs ComfyUI. The clean install below used uv, Python 3.12 and FFmpeg on an Apple silicon Mac. For a new host, run these commands in an empty working directory.

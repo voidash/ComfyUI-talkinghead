@@ -6,7 +6,7 @@ requires-python = ">=3.10"
 license = { file = "LICENSE" }
 dependencies = [
     "av",
-    "ampixa-talkinghead @ git+https://github.com/Ampixa/talkinghead.git@a61c5e346dc5ac40f1149bebaefcf87ac477e2b2",
+    "ampixa-talkinghead @ git+https://github.com/Ampixa/talkinghead.git@41fa7b667e98abe4f0e3a900c714d39d276cb240",
 ]
 
 [project.urls]

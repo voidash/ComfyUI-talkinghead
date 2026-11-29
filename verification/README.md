@@ -41,7 +41,7 @@ cp timing1.wav timing2.wav
 
 ## Evidence inventory and retention
 
-Codex sessions `/root` and `/root/verify`, job `8cfc2354`, created the evidence on 2026-11-29 UTC on `cdjks-MacBook-Pro-2`. The original test directory was `/Users/cdjk/.claude/jobs/8cfc2354/tmp/codex/comfy_talkinghead_scratch`. The source checkout is `/Users/cdjk/github/ComfyUI-talkinghead`. Git history records individual source authors and revisions. The host, input checksums, reference revision, weights revision and result hashes are in `results.json`.
+Codex sessions `/root` and `/root/verify`, job `8cfc2354`, created the evidence on 2026-11-29 UTC on an M4 Pro MacBook Pro. The original test directory was `<scratch>`. The source checkout is `~/github/ComfyUI-talkinghead`. Git history records individual source authors and revisions. The host, input checksums, reference revision, weights revision and result hashes are in `results.json`.
 
 | File | Role |
 | --- | --- |
@@ -75,6 +75,6 @@ Sizes and SHA-256 digests below identify the release evidence. Ordinary source a
 
 ### Scratch cleanup
 
-Deletion target: `/Users/cdjk/.claude/jobs/8cfc2354/tmp/codex/comfy_talkinghead_scratch` (5,912,344 KiB allocated across the tree before removal). This was the job-owned host, package cache, test media, browser profile, logs and independent verification scratch. The final queue was empty, both task services were stopped, and the open-file scan found no users. The original inputs remain in the talkinghead checkout. The repository holds the checked workflow exports, screenshot, model revision, video hashes, measured results and clean-install logs. The disposable source clones and environments can be rebuilt from the recorded revisions.
+Deletion target: `<scratch>` (5,912,344 KiB allocated across the tree before removal). This was the job-owned host, package cache, test media, browser profile, logs and independent verification scratch. The final queue was empty, both task services were stopped, and the open-file scan found no users. The original inputs remain in the talkinghead checkout. The repository holds the checked workflow exports, screenshot, model revision, video hashes, measured results and clean-install logs. The disposable source clones and environments can be rebuilt from the recorded revisions.
 
 Removed the directory and verified its absence. The volume reported 12,730,876 KiB available immediately before removal and 16,239,492 KiB afterwards, a net gain of 3.35 GiB. The deleted MP4 containers and full diagnostics are no longer independently restorable.
