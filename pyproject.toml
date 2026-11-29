@@ -10,8 +10,8 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/Ampixa/ComfyUI-talkinghead"
+Repository = "https://github.com/voidash/ComfyUI-talkinghead"
 
 [tool.comfy]
-PublisherId = "ampixa"
+PublisherId = "voidash"
 DisplayName = "talkinghead"

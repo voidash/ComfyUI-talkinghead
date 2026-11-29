@@ -17,10 +17,10 @@ uv venv --python 3.12 --seed .venv
 uv pip install --python .venv/bin/python -r ComfyUI/requirements.txt
 ```
 
-Clone the pack into `ComfyUI/custom_nodes`. The reviewed local checkout can be installed immediately. After publication, use `https://github.com/Ampixa/ComfyUI-talkinghead.git` as the clone source.
+Clone the pack into `ComfyUI/custom_nodes` and install its requirements into ComfyUI's Python environment:
 
 ```sh
-git clone ~/github/ComfyUI-talkinghead ComfyUI/custom_nodes/ComfyUI-talkinghead
+git clone https://github.com/voidash/ComfyUI-talkinghead.git ComfyUI/custom_nodes/ComfyUI-talkinghead
 uv pip install --python .venv/bin/python -r ComfyUI/custom_nodes/ComfyUI-talkinghead/requirements.txt
 ```
 
