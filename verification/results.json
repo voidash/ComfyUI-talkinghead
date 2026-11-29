@@ -497,5 +497,84 @@
       "frames": 214
     },
     "lse_c_absolute_delta": 0.0
+  },
+  "final_clean_install": {
+    "tested_commit": "27dea42733f0ff361ce757d85a6f61ed405b07db",
+    "clean_host": true,
+    "new_venv": true,
+    "reused_downloads": "uv package cache and downloaded model weights",
+    "extra_custom_nodes": [],
+    "prompt_id": "50dbf80a-80c2-43f7-84d0-57cacf78f317",
+    "outputs": {
+      "images": [
+        {
+          "filename": "talkinghead_00001_.mp4",
+          "subfolder": "video",
+          "type": "output",
+          "metadata": {
+            "kind": "video",
+            "width": 962,
+            "height": 1280,
+            "duration": 8.6,
+            "fps": 25.0,
+            "frame_count": 215
+          }
+        }
+      ],
+      "animated": [
+        true
+      ]
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "50dbf80a-80c2-43f7-84d0-57cacf78f317",
+            "timestamp": 1795930558477
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [],
+            "prompt_id": "50dbf80a-80c2-43f7-84d0-57cacf78f317",
+            "timestamp": 1795930558479
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "50dbf80a-80c2-43f7-84d0-57cacf78f317",
+            "timestamp": 1795930575263
+          }
+        ]
+      ]
+    },
+    "mp4_sha256": "c2552d4ec7b55ef5bce1f00daa026492f00240f94d5a000c1563326ac888bf35",
+    "mp4_bytes": 8453778,
+    "rgb": {
+      "frames": 215,
+      "frame_shape": [
+        1280,
+        962,
+        3
+      ],
+      "fps": 25,
+      "squared_error": 3676993267,
+      "values": 794227200,
+      "psnr_db": 41.47532282562701,
+      "worst_frame_psnr_db": 38.942932188842526,
+      "zero_based_frames_below_40_db": [
+        0,
+        1
+      ],
+      "rgb_sha256": [
+        "6b5b948bae844bcbe7ce3b85252f047b2193c791fb5426de8f57470387f32cbb",
+        "1b260611daa4335a7f71dcfe6be14edfa0b8c6661942a9dfa414dda8463e0fb2"
+      ]
+    }
   }
 }

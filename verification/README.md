@@ -58,3 +58,23 @@ Codex sessions `/root` and `/root/verify`, job `8cfc2354`, created the evidence 
 Owner: Ampixa. Status: reference for the 0.1.0 release review. Last reviewed 2026-11-29 UTC. Review again 2026-12-06 and on the next release. Retain with the source while these examples or benchmark claims are distributed. Replace the evidence when the host, runtime or examples change. Restore committed files with Git, and regenerate test outputs using the commands above. The evidence and workflows are not on Hugging Face; the models are from `ampixa/talkinghead` at the revision in the results. The independent check read the same movies. Historical MP4 containers and temporary logs are disposable; exact bytes, including embedded prompt metadata, are not promised by a rerun.
 
 Code and documentation are Apache-2.0. The screenshot and its derivative portrait are CC BY-SA 4.0. Google FLEURS audio is CC BY 4.0. Source credits and license links are in the root NOTICE. No model files or recordings are redistributed in this repository.
+
+### Retained file inventory
+
+Sizes and SHA-256 digests below identify the release evidence. Ordinary source and this manifest are identified by Git.
+
+| Path from repository root | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `example_workflows/talkinghead-pixel-exact.json` | 4709 | `a4d820fb1c931042d0db97e7e9428408b7bddf873a1fa56e84d4442894e5a92a` |
+| `example_workflows/talkinghead.json` | 4667 | `f95094f863df921a6157c56a645883d11ae1a2238b8f1bd6af3b7a43b76c7a80` |
+| `example_workflows/talkinghead.png` | 434102 | `8e49bfafa611bbc69271b463629b89876f499fd0385d94ab9e3ab2d123b1d7bd` |
+| `verification/clean-install.log` | 15269 | `7b072953ed1721a0f2b3513d0767543f380a0d8010f2d7889e7cc9dcfa219c9a` |
+| `verification/example.api.json` | 1131 | `700b13933109fd6c709c63eb00b1b7f8c4f732b6ca90a048cd0ae614c9010652` |
+| `verification/index.html` | 5574 | `8e05d667dbdcce5609af7b516365b87f99bb4d7f14f0a9d5c10744f8ca93edf2` |
+| `verification/results.json` | 17390 | `79227ea78e440009b7724212a0d30157c4f2919d0a1630b06ed9a8424a5d213b` |
+
+### Scratch cleanup
+
+Deletion target: `/Users/cdjk/.claude/jobs/8cfc2354/tmp/codex/comfy_talkinghead_scratch` (5,912,344 KiB allocated across the tree before removal). This was the job-owned host, package cache, test media, browser profile, logs and independent verification scratch. The final queue was empty, both task services were stopped, and the open-file scan found no users. The original inputs remain in the talkinghead checkout. The repository holds the checked workflow exports, screenshot, model revision, video hashes, measured results and clean-install logs. The disposable source clones and environments can be rebuilt from the recorded revisions.
+
+Removed the directory and verified its absence. The volume reported 12,730,876 KiB available immediately before removal and 16,239,492 KiB afterwards, a net gain of 3.35 GiB. The deleted MP4 containers and full diagnostics are no longer independently restorable.
