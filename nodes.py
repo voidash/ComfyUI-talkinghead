@@ -14,13 +14,13 @@ from PIL import Image
 from scipy.io import wavfile
 
 try:
-    from comfy_api.latest import InputImpl
+    import comfy_api.latest as comfy_api
 except ModuleNotFoundError as exc:
     if exc.name not in {"comfy_api", "comfy_api.latest"}:
         raise
-    InputImpl = None
+    comfy_api = None
 
-VideoFromFile = getattr(InputImpl, "VideoFromFile", None)
+VideoFromFile = getattr(getattr(comfy_api, "InputImpl", None), "VideoFromFile", None)
 log = logging.getLogger(__name__)
 
 
@@ -55,6 +55,8 @@ class LoadAvatar:
 
 
 def _write_audio(audio, path):
+    if not isinstance(audio, dict):
+        raise ValueError("talkinghead Speak needs an AUDIO input with waveform and sample_rate.")
     waveform = audio.get("waveform")
     rate = audio.get("sample_rate")
     if not isinstance(rate, int) or rate <= 0:
@@ -81,7 +83,7 @@ def _decode_frames(movie, count, bar):
             if decoded > count:
                 raise ValueError(f"talkinghead returned more than the expected {count} frames.")
             np.divide(frame.to_ndarray(format="rgb24"), 255, out=pixels[decoded - 1], dtype=np.float32)
-            bar.update_absolute(2 + decoded, 2 + count)
+            bar.update_absolute(80 + 20 * decoded // count)
         if decoded != count:
             raise ValueError(f"talkinghead returned {decoded} frames, expected {count}.")
         return frames
@@ -110,14 +112,14 @@ class Speak:
             wav, movie = Path(tmp) / "speech.wav", Path(tmp) / "avatar.mp4"
             _write_audio(audio, wav)
             # Upstream renders in one blocking call. Report completed stages, then actual decoded frames.
-            bar = ProgressBar(3)
-            bar.update(1)
+            bar = ProgressBar(100)
+            bar.update_absolute(1)
             start = perf_counter()
             try:
                 avatar.speak(wav, movie, emotion=None if emotion == "default" else emotion,
                              head_motion=head_motion, gestures=None if gestures == "none" else gestures, seed=seed)
                 log.info("talkinghead Avatar.speak took %.3f s: %s", perf_counter() - start, avatar.last_stats)
-                bar.update_absolute(2)
+                bar.update_absolute(80)
                 frames = _decode_frames(movie, avatar.last_stats["frames"], bar)
                 result = (frames, audio, float(FPS))
                 if VideoFromFile:
