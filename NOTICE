@@ -1,0 +1,15 @@
+ComfyUI-talkinghead
+Copyright 2026 Ampixa
+
+This node pack uses ampixa-talkinghead, Copyright 2026 Ampixa,
+under the Apache License, Version 2.0.
+https://github.com/Ampixa/talkinghead
+See that project's NOTICE for its third-party component credits.
+Model weights are distributed separately.
+
+The workflow screenshot includes a resized portrait and an AI-animated
+adaptation of “Nepali cultural attire” by Bibek Raut, CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Nepali_cultural_attire.jpg
+The screenshot is shared under https://creativecommons.org/licenses/by-sa/4.0/.
+The example speech recording is from Google FLEURS, CC BY 4.0.
+https://huggingface.co/datasets/google/fleurs

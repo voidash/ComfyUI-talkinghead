@@ -1,0 +1,16 @@
+[project]
+name = "talkinghead"
+version = "0.1.0"
+description = "Render a talking avatar from a portrait and speech with Ampixa talkinghead."
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+    "ampixa-talkinghead @ git+https://github.com/Ampixa/talkinghead.git@a61c5e346dc5ac40f1149bebaefcf87ac477e2b2",
+]
+
+[project.urls]
+Repository = "https://github.com/Ampixa/ComfyUI-talkinghead"
+
+[tool.comfy]
+PublisherId = "ampixa"
+DisplayName = "talkinghead"
