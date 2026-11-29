@@ -5,6 +5,7 @@ description = "Render a talking avatar from a portrait and speech with Ampixa ta
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
 dependencies = [
+    "av",
     "ampixa-talkinghead @ git+https://github.com/Ampixa/talkinghead.git@a61c5e346dc5ac40f1149bebaefcf87ac477e2b2",
 ]
 
