@@ -1,0 +1,69 @@
+{
+  "1": {
+    "inputs": {
+      "image": "face04.jpg"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "2": {
+    "inputs": {
+      "renderer": "auto",
+      "image": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "TalkingheadLoadAvatar",
+    "_meta": {
+      "title": "talkinghead Load Avatar"
+    }
+  },
+  "3": {
+    "inputs": {
+      "audio": "english_female_2.wav"
+    },
+    "class_type": "LoadAudio",
+    "_meta": {
+      "title": "Load Audio"
+    }
+  },
+  "4": {
+    "inputs": {
+      "emotion": "default",
+      "head_motion": 1,
+      "gestures": "none",
+      "seed": 1,
+      "avatar": [
+        "2",
+        0
+      ],
+      "audio": [
+        "3",
+        0
+      ]
+    },
+    "class_type": "TalkingheadSpeak",
+    "_meta": {
+      "title": "talkinghead Speak"
+    }
+  },
+  "5": {
+    "inputs": {
+      "filename_prefix": "video/talkinghead",
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video": [
+        "4",
+        3
+      ]
+    },
+    "class_type": "SaveVideo",
+    "_meta": {
+      "title": "Save Video"
+    }
+  }
+}

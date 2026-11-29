@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>talkinghead · ComfyUI verification</title>
+<style>
+:root{color-scheme:light;--ink:#172528;--muted:#485c60;--line:#c9d6d3;--accent:#05664e}
+*{box-sizing:border-box}body{margin:0;background:#f8faf8;color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main{max-width:1020px;margin:auto;padding:46px 30px 72px}h1,h2{line-height:1.12;letter-spacing:-.035em}
+h1{font-size:clamp(34px,5vw,55px);margin:0 0 12px}h2{font-size:26px;margin:36px 0 10px}
+p{max-width:78ch;margin:9px 0 16px}a{color:var(--accent);text-underline-offset:3px}
+figure{margin:28px 0 0}img{width:100%;display:block;border-radius:6px}figcaption,.small{font-size:14px;color:var(--muted);margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:16px;font-variant-numeric:tabular-nums}
+th,td{padding:10px 14px 10px 0;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}code{font-size:.91em}.scroll{overflow-x:auto}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:15px}
+</style>
+<main>
+<h1>talkinghead for ComfyUI</h1>
+<p>One portrait and one speech recording produce a 25 fps video. The JPEG example passed the whole-video comparison. The pixel-exact example reproduced every frame of the direct Python render.</p>
+<p><a href="../example_workflows/talkinghead.json">JPEG workflow</a> · <a href="../example_workflows/talkinghead-pixel-exact.json">Pixel-exact workflow</a> · <a href="../README.md">Install and run</a></p>
+<figure><a href="../example_workflows/talkinghead.png"><img src="../example_workflows/talkinghead.png" alt="ComfyUI workflow connecting Load Image, Load Avatar, Load Audio, Speak and Save Video. The output node previews the animated portrait."></a>
+<figcaption>Live Save Video preview from the HTTP test. AI-animated portrait adapted from Bibek Raut, CC BY-SA 4.0. <a href="../NOTICE">Credits</a></figcaption></figure>
+<h2>Parity against Avatar.speak()</h2>
+<p>The reference used the original <code>face04.jpg</code>, the complete 8.58-second <code>english_female_2.wav</code>, renderer <code>auto</code> and seed 1. The workflow used stock Load Image, Load Audio and Save Video. Each saved MP4 contains 215 frames at 962 × 1280.</p>
+<div class="scroll"><table>
+<thead><tr><th>Input to ComfyUI</th><th>RGB PSNR, all frames</th><th>Lowest frame</th><th>SyncNet LSE-C</th><th>Absolute difference</th></tr></thead>
+<tbody><tr><td>Original JPEG</td><td>41.4753 dB</td><td>38.9429 dB</td><td>5.45620</td><td>0.02638</td></tr>
+<tr><td>Same portrait, lossless PNG</td><td>Identical</td><td>Identical</td><td>5.48258</td><td>0.00000</td></tr>
+<tr><td>Direct JPEG reference</td><td colspan="2">Reference</td><td>5.48258</td><td>—</td></tr></tbody></table></div>
+<p>The JPEG workflow met the 40 dB whole-video threshold and 0.1 LSE-C tolerance. Frames 0 and 1 fell below 40 dB individually. ComfyUI uses PyAV to read JPEGs and talkinghead uses OpenCV. Exporting the latter’s decoded pixels as PNG preserved the source resolution and eliminated the difference across all 794,227,200 RGB values.</p>
+<p class="small">The supplied SyncNet scorer uses 214 complete audio-frame intervals from this recording. Both comparisons used the original WAV. <a href="results.json">Measurements, checksums and independent audit</a></p>
+<h2>Ten seconds on M4 Pro</h2>
+<div class="scroll"><table><thead><tr><th>Timed stage</th><th>Run 1</th><th>Run 2</th></tr></thead>
+<tbody><tr><td>Upstream rendering and compositor close</td><td>8.61 s</td><td>8.58 s</td></tr>
+<tr><td>Full Avatar.speak() call</td><td>8.919 s</td><td>8.855 s</td></tr>
+<tr><td>ComfyUI execution through Save Video</td><td>10.353 s</td><td>10.315 s</td></tr></tbody></table></div>
+<p>The input was the same recording looped and cut at 160,000 samples. Both runs rendered 250 frames with a warm Core ML renderer. ComfyUI reused Load Image and Load Avatar and executed Speak and Save Video again. Workflow time includes frame decoding and saving the MP4.</p>
+<h2>Install and integration checks</h2>
+<p>ComfyUI v0.46.0, Python 3.12.13, macOS 26.5.2, M4 Pro with 24 GB. A new virtual environment installed ComfyUI’s torch 2.15.0 before the pack. Talkinghead came from Git at <code>a61c5e3</code>. The first use fetched the Apple weights into an empty directory.</p>
+<p>Both example graphs were serialized and reloaded in the real frontend, exported as prompts, and submitted to the local server. VideoHelperSuite also saved an H.264/AAC MP4 using all three component outputs. A blank input returned “no usable frontal face.” A second control test exercised the happy emotion, automatic gestures, increased head motion and the maximum seed.</p>
+<p><a href="clean-install.log">Clean-install log</a> · <a href="example.api.json">HTTP prompt</a> · <a href="README.md">Reproduce the checks</a></p>
+<h2>Deviations</h2>
+<p>The pixel-exact workflow adds a lossless conversion of the requested JPEG. The direct baseline and original-JPEG workflow both use the original file. The 10-second timing uses a loop because the supplied recording is shorter than 10 seconds. Measurements cover the Mac; NVIDIA performance figures in the README come from upstream.</p>
+<footer>Local release candidate 0.1.0 · <a href="https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0">Host release</a> · <a href="https://github.com/Ampixa/talkinghead/tree/a61c5e346dc5ac40f1149bebaefcf87ac477e2b2">Runtime revision</a></footer>
+</main>
+</html>

@@ -1,0 +1,501 @@
+{
+  "created_utc": "2026-11-29T05:32:52.196300+00:00",
+  "job": "8cfc2354",
+  "host": {
+    "os": "darwin",
+    "ram_total": 25769803776,
+    "ram_free": 3092250624,
+    "comfyui_version": "0.46.0",
+    "required_frontend_version": "1.59.6",
+    "installed_templates_version": "0.11.111",
+    "required_templates_version": "0.11.111",
+    "comfy_package_versions": [
+      {
+        "name": "comfyui-frontend-package",
+        "installed": "1.59.6",
+        "required": "1.59.6"
+      },
+      {
+        "name": "comfyui-workflow-templates",
+        "installed": "0.11.111",
+        "required": "0.11.111"
+      },
+      {
+        "name": "comfyui-embedded-docs",
+        "installed": "0.5.17",
+        "required": "0.5.17"
+      },
+      {
+        "name": "comfy-aimdo",
+        "installed": "0.6.0",
+        "required": "0.6.0"
+      },
+      {
+        "name": "comfy-kitchen",
+        "installed": "0.2.41",
+        "required": "0.2.41"
+      }
+    ],
+    "python_version": "3.12.13 (main, Jun 23 2026, 15:44:24) [Clang 22.1.3 ]",
+    "pytorch_version": "2.15.0",
+    "embedded_python": false,
+    "deploy_environment": "local-git",
+    "argv": [
+      "main.py",
+      "--listen",
+      "127.0.0.1",
+      "--port",
+      "8197"
+    ]
+  },
+  "hardware": "Apple M4 Pro, 24 GB; macOS 26.5.2",
+  "revisions": {
+    "comfyui": "a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+    "talkinghead": "a61c5e346dc5ac40f1149bebaefcf87ac477e2b2",
+    "weights": "4b65dd2b5df7c69264302a086d09dd999f26a185",
+    "ditto": "c3e47eee2e626500017a0556b470d6d4182f85e8",
+    "scorer_sha256": "e00a0f3679606aa3ee9c184ae902b8c7a7519af5c8c80c4df2b8f00a30bd882d",
+    "vhs": "775ae691ecbab6a6d09a2c186f95d130cf8a10d3"
+  },
+  "inputs": {
+    "face04.jpg": "5938c4f850e2682de94a0deb19483f5af99926457fbd6feecedd334d41c4129a",
+    "english_female_2.wav": "e5a3bcfed0fc33d60499fac94c0f47a7cdda8f094b2dc1a02f5288748b1d3bb1",
+    "face04-lossless.png": "806f4bdab16ed66ea32e3d86797efa24afd5f4898d00226957b9064185481d31",
+    "timing1.wav": "e28cf2a4223b0c7d1deeae0dabd6d41ecc488c67c4a8a6fb7cc120bc01fce742",
+    "timing2.wav": "e28cf2a4223b0c7d1deeae0dabd6d41ecc488c67c4a8a6fb7cc120bc01fce742"
+  },
+  "baseline": {
+    "photo": "face04.jpg",
+    "audio": "english_female_2.wav",
+    "renderer": "auto",
+    "seed": 1,
+    "sha256": "85186a6c45c0991c89ab9cfd021fc588511254c1bb84ffc6d0835133414013c6",
+    "bytes": 8421791,
+    "stats": "{'frames': 215, 'audio_motion_s': 20.96, 'render_s': 10.39, 'ms_per_frame': 48.1, 'backend': 'coreml'}"
+  },
+  "jpeg": {
+    "rgb": {
+      "frames": 215,
+      "frame_shape": [
+        1280,
+        962,
+        3
+      ],
+      "fps": 25,
+      "squared_error": 3676993267,
+      "values": 794227200,
+      "psnr_db": 41.47532282562701,
+      "worst_frame_psnr_db": 38.942932188842526,
+      "zero_based_frames_below_40_db": [
+        0,
+        1
+      ],
+      "rgb_sha256": [
+        "6b5b948bae844bcbe7ce3b85252f047b2193c791fb5426de8f57470387f32cbb",
+        "1b260611daa4335a7f71dcfe6be14edfa0b8c6661942a9dfa414dda8463e0fb2"
+      ]
+    },
+    "syncnet": {
+      "lse_d": 7.303967475891113,
+      "lse_c": 5.456199645996094,
+      "offset": 1,
+      "frames": 214
+    }
+  },
+  "lossless_png": {
+    "rgb": {
+      "frames": 215,
+      "frame_shape": [
+        1280,
+        962,
+        3
+      ],
+      "fps": 25,
+      "squared_error": 0,
+      "values": 794227200,
+      "psnr_db": "infinite",
+      "worst_frame_psnr_db": "infinite",
+      "zero_based_frames_below_40_db": [],
+      "rgb_sha256": [
+        "6b5b948bae844bcbe7ce3b85252f047b2193c791fb5426de8f57470387f32cbb",
+        "6b5b948bae844bcbe7ce3b85252f047b2193c791fb5426de8f57470387f32cbb"
+      ]
+    },
+    "syncnet": {
+      "lse_d": 7.257058620452881,
+      "lse_c": 5.482577800750732,
+      "offset": 1,
+      "frames": 214
+    }
+  },
+  "reference_syncnet": {
+    "lse_d": 7.257058620452881,
+    "lse_c": 5.482577800750732,
+    "offset": 1,
+    "frames": 214
+  },
+  "http_history": {
+    "gate": {
+      "prompt_id": "13e5433f-0aa6-446b-9482-b9a55f8aad47",
+      "status": "success",
+      "cached_nodes": [],
+      "start_ms": 1795929949139,
+      "end_ms": 1795929965870,
+      "file": "talkinghead_00001_.mp4",
+      "sha256": "025a9053f55842bbdc3c4dffa52cea60766ee419e32991ab47cbb43e949bf806",
+      "bytes": 8453778,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 962,
+          "height": 1280,
+          "avg_frame_rate": "25/1",
+          "nb_frames": "215"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "16000",
+          "channels": 1,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "136"
+        }
+      ]
+    },
+    "gate-final": {
+      "prompt_id": "4133d9d8-1f24-4f43-b4b8-61be6abd4adf",
+      "status": "success",
+      "cached_nodes": [
+        "3"
+      ],
+      "start_ms": 1795930094842,
+      "end_ms": 1795930106748,
+      "file": "talkinghead_00002_.mp4",
+      "sha256": "69bae2596a6355e2b97c23c751bcfcff0731f9fa818e8f09618e4487ef182108",
+      "bytes": 8453778,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 962,
+          "height": 1280,
+          "avg_frame_rate": "25/1",
+          "nb_frames": "215"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "16000",
+          "channels": 1,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "136"
+        }
+      ]
+    },
+    "exact-shipped": {
+      "prompt_id": "cadee404-27cc-4262-a163-bb6ee887f03b",
+      "status": "success",
+      "cached_nodes": [
+        "3"
+      ],
+      "start_ms": 1795930231567,
+      "end_ms": 1795930248942,
+      "file": "talkinghead-pixel-exact_00001_.mp4",
+      "sha256": "886558e15565b2da9314cfbec550d6bdd091277d5fef238d18035863877ae82c",
+      "bytes": 8425666,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 962,
+          "height": 1280,
+          "avg_frame_rate": "25/1",
+          "nb_frames": "215"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "16000",
+          "channels": 1,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "136"
+        }
+      ]
+    },
+    "timing1": {
+      "prompt_id": "8c930194-836e-4231-8809-32412a4f9b68",
+      "status": "success",
+      "cached_nodes": [
+        "1",
+        "2"
+      ],
+      "start_ms": 1795930107831,
+      "end_ms": 1795930118184,
+      "file": "timing1_00001_.mp4",
+      "sha256": "9ecb8fcbf61099798e79553aab119b6769019739c6f9669f74169cb5dcad8d74",
+      "bytes": 10072794,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 962,
+          "height": 1280,
+          "avg_frame_rate": "25/1",
+          "nb_frames": "250"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "16000",
+          "channels": 1,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "158"
+        }
+      ]
+    },
+    "timing2": {
+      "prompt_id": "b60c7be5-b263-40b2-a68b-251f4c32ba79",
+      "status": "success",
+      "cached_nodes": [
+        "1",
+        "2"
+      ],
+      "start_ms": 1795930118500,
+      "end_ms": 1795930128815,
+      "file": "timing2_00001_.mp4",
+      "sha256": "4e318ac13cf6f9cad0dc8b76401fb078f53ef36c6b3ad530dbc213c8de37eb46",
+      "bytes": 10072794,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 962,
+          "height": 1280,
+          "avg_frame_rate": "25/1",
+          "nb_frames": "250"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "16000",
+          "channels": 1,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "158"
+        }
+      ]
+    },
+    "vhs": {
+      "prompt_id": "937c2c3d-6e1f-442e-9ce1-21ce839a3cd1",
+      "status": "success",
+      "cached_nodes": [
+        "1",
+        "2"
+      ],
+      "start_ms": 1795930129145,
+      "end_ms": 1795930140627,
+      "file": "vhs_00001-audio.mp4",
+      "sha256": "c71d8dc9335ae9dda45c8a41a4e02b55088e27b1b6b9ada0a62bd9859b7fd97f",
+      "bytes": 1747602,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 962,
+          "height": 1280,
+          "avg_frame_rate": "25/1",
+          "nb_frames": "215"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "16000",
+          "channels": 1,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "135"
+        }
+      ]
+    },
+    "controls": {
+      "prompt_id": "a22ba85c-c35d-436e-98cf-4c9d7ecf47bf",
+      "status": "success",
+      "cached_nodes": [
+        "3"
+      ],
+      "start_ms": 1795930178325,
+      "end_ms": 1795930196029,
+      "file": "controls_00001_.mp4",
+      "sha256": "996a9b1e150188c40ab5b55eda1484ab7e93eefd840750f66480c14824904db1",
+      "bytes": 8972962,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 962,
+          "height": 1280,
+          "avg_frame_rate": "25/1",
+          "nb_frames": "215"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "16000",
+          "channels": 1,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "136"
+        }
+      ]
+    },
+    "blank": {
+      "prompt_id": "b303fe69-5a6f-4e98-be2f-5fbb1af811c5",
+      "status": "error",
+      "cached_nodes": [
+        "3"
+      ],
+      "start_ms": 1795930165587,
+      "end_ms": 1795930165851,
+      "error": "talkinghead Load Avatar could not register the portrait: no usable frontal face found in /var/folders/q_/9s2d9ctj6rq165znhnrj6wz40000gn/T/talkinghead-avatar-jbf7jqxu/portrait.png (MediaPipe face landmarker found no face)"
+    }
+  },
+  "server_timings": [
+    "[INFO] talkinghead Avatar.speak took 10.237 s: {'frames': 215, 'audio_motion_s': 0.46, 'render_s': 7.48, 'ms_per_frame': 34.6, 'backend': 'coreml'}",
+    "[INFO] Prompt executed in 12.34 seconds",
+    "[INFO] talkinghead Avatar.speak took 9.877 s: {'frames': 215, 'audio_motion_s': 0.24, 'render_s': 7.3, 'ms_per_frame': 33.7, 'backend': 'coreml'}",
+    "[INFO] Prompt executed in 11.91 seconds",
+    "[INFO] talkinghead Avatar.speak took 8.919 s: {'frames': 250, 'audio_motion_s': 0.21, 'render_s': 8.61, 'ms_per_frame': 34.3, 'backend': 'coreml'}",
+    "[INFO] Prompt executed in 10.35 seconds",
+    "[INFO] talkinghead Avatar.speak took 8.855 s: {'frames': 250, 'audio_motion_s': 0.19, 'render_s': 8.58, 'ms_per_frame': 34.1, 'backend': 'coreml'}",
+    "[INFO] Prompt executed in 10.32 seconds",
+    "[INFO] talkinghead Avatar.speak took 7.752 s: {'frames': 215, 'audio_motion_s': 0.23, 'render_s': 7.44, 'ms_per_frame': 34.4, 'backend': 'coreml'}",
+    "[INFO] Prompt executed in 11.48 seconds",
+    "[INFO] Prompt executed in 0.27 seconds",
+    "[INFO] talkinghead Avatar.speak took 15.056 s: {'frames': 215, 'audio_motion_s': 0.72, 'render_s': 9.92, 'ms_per_frame': 45.7, 'backend': 'coreml'}",
+    "[INFO] Prompt executed in 17.71 seconds",
+    "[INFO] talkinghead Avatar.speak took 15.220 s: {'frames': 215, 'audio_motion_s': 0.4, 'render_s': 12.1, 'ms_per_frame': 56.1, 'backend': 'coreml'}",
+    "[INFO] Prompt executed in 17.37 seconds"
+  ],
+  "independent_check_jpeg": {
+    "sources": [
+      "reference.mp4",
+      "ComfyUI/output/video/talkinghead_00001_.mp4"
+    ],
+    "sha256": [
+      "85186a6c45c0991c89ab9cfd021fc588511254c1bb84ffc6d0835133414013c6",
+      "025a9053f55842bbdc3c4dffa52cea60766ee419e32991ab47cbb43e949bf806"
+    ],
+    "frames": 215,
+    "shape": [
+      1280,
+      962,
+      3
+    ],
+    "rgb_global_psnr": 41.47532282562701,
+    "rgb_min_frame_psnr": 38.942932188842526,
+    "count_below_40": 2,
+    "zero_based_indices_below_40": [
+      0,
+      1
+    ],
+    "checker": "Codex /root/verify, job 8cfc2354",
+    "completed_at": "2026-11-29T05:28:01.740280+00:00",
+    "psnr_method": "Independent PyAV RGB24 decoding, float64 mean square differences of every pixel of every aligned frame. Pixel range 0..255.",
+    "command": "OMP_NUM_THREADS=4 ~/github/ditto/.venv/bin/python ~/github/ditto/tools/syncnet_score.py --video V --audio ~/github/talkinghead/examples/audio/english_female_2.wav",
+    "syncnet": {
+      "reference": {
+        "lse_d": 7.257058620452881,
+        "lse_c": 5.482577800750732,
+        "offset": 1,
+        "frames": 214
+      },
+      "workflow": {
+        "lse_d": 7.303967475891113,
+        "lse_c": 5.456199645996094,
+        "offset": 1,
+        "frames": 214
+      }
+    },
+    "lse_c_absolute_delta": 0.026378154754638672,
+    "verdict": "Whole-clip RGB PSNR and LSE-C pass. A minimum-per-frame 40 dB requirement would fail on the first two frames."
+  },
+  "independent_check_timing_and_lossless": {
+    "auditor": "Codex /root/verify",
+    "time": "2026-11-29T05:30:02.486939+00:00",
+    "source_commit": "9ac5da5",
+    "source_verdict": "The final node calls upstream with the selected controls, preserves the passthrough AUDIO and encoded VIDEO and uses monotonic progress. Host-feature detection preserves import failures for missing transitive dependencies. No quality-reducing fallback in the adapter.",
+    "rgb24_control": {
+      "videos": [
+        "reference.mp4",
+        "ComfyUI/output/test/lossless_00001_.mp4"
+      ],
+      "frames": 215,
+      "rgb_sha256": [
+        "6b5b948bae844bcbe7ce3b85252f047b2193c791fb5426de8f57470387f32cbb",
+        "6b5b948bae844bcbe7ce3b85252f047b2193c791fb5426de8f57470387f32cbb"
+      ],
+      "nonidentical_indices": []
+    },
+    "timing": [
+      {
+        "id": "8c930194-836e-4231-8809-32412a4f9b68",
+        "workflow_elapsed_s": 10.353,
+        "cached_nodes": [
+          "1",
+          "2"
+        ],
+        "avatar_speak_s": 8.919,
+        "upstream_stats": {
+          "frames": 250,
+          "audio_motion_s": 0.21,
+          "render_s": 8.61,
+          "ms_per_frame": 34.3,
+          "backend": "coreml"
+        },
+        "output_metadata": {
+          "kind": "video",
+          "width": 962,
+          "height": 1280,
+          "duration": 10.0,
+          "fps": 25.0,
+          "frame_count": 250
+        }
+      },
+      {
+        "id": "b60c7be5-b263-40b2-a68b-251f4c32ba79",
+        "workflow_elapsed_s": 10.315,
+        "cached_nodes": [
+          "1",
+          "2"
+        ],
+        "avatar_speak_s": 8.855,
+        "upstream_stats": {
+          "frames": 250,
+          "audio_motion_s": 0.19,
+          "render_s": 8.58,
+          "ms_per_frame": 34.1,
+          "backend": "coreml"
+        },
+        "output_metadata": {
+          "kind": "video",
+          "width": 962,
+          "height": 1280,
+          "duration": 10.0,
+          "fps": 25.0,
+          "frame_count": 250
+        }
+      }
+    ],
+    "syncnet_control": {
+      "lse_d": 7.257058620452881,
+      "lse_c": 5.482577800750732,
+      "offset": 1,
+      "frames": 214
+    },
+    "syncnet_reference": {
+      "lse_d": 7.257058620452881,
+      "lse_c": 5.482577800750732,
+      "offset": 1,
+      "frames": 214
+    },
+    "lse_c_absolute_delta": 0.0
+  }
+}
